@@ -6,13 +6,21 @@ from .log_level import LogLevel
 
 
 class Logger:
-    def __init__(self, *, name: Optional[str] = None):
+    def __init__(self, *, name: Optional[str] = None, file: Optional[str] = None):
         self.format = LoggerFormatter()
         self.logger = logging.getLogger(name)
         self.logger.setLevel(logging.DEBUG)
         handler = logging.StreamHandler(sys.stdout)
-        handler.setFormatter(LoggerFormatter())
+        handler.setFormatter(self.format)
         self.logger.addHandler(handler)
+        if file:
+            file_handler = logging.FileHandler(
+                f"logs/{file}.log",
+                encoding="utf-8",
+                mode="w",
+            )
+            file_handler.setFormatter(self.format)
+            self.logger.addHandler(file_handler)
 
     def success(self, message: str, *args, **kwargs):
         return self.logger.log(

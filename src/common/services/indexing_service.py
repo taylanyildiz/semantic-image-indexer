@@ -40,6 +40,4 @@ class IndexingService:
             query_images=images,
             n_results=3,
         )
-        ids: list = result.get("ids")
-        distance: list = result.get("distances")
         return result

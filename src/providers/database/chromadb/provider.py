@@ -1,3 +1,4 @@
+from common.interfaces import AIProvider
 import chromadb
 from chromadb import Collection, ClientAPI
 from configs.database import ChromaDBConfig
@@ -9,13 +10,14 @@ from common.utils import OpenCLIPEmbeddingFunction
 
 
 class ChromaDBProvider:
-    def __init__(self):
+    def __init__(self,ai_provider: Optional[AIProvider]):
         self.host = ChromaDBConfig.host()
         self.port = ChromaDBConfig.port()
         self.logger = Logger(name="ChromaDB")
         self.logger.info(f"ChromaDB Host: {self.host}")
         self.logger.info(f"ChromaDB Port: {self.port}")
         self.client: Optional[ClientAPI] = None
+        self.ai_provider = ai_provider
 
     def connection(self) -> ClientAPI:
         self.client = chromadb.HttpClient(
@@ -37,6 +39,6 @@ class ChromaDBProvider:
         self.logger.info(f"ChromaDB Collection: {name}")
         return self.client.get_or_create_collection(
             name,
-            embedding_function=OpenCLIPEmbeddingFunction(),
+            embedding_function=OpenCLIPEmbeddingFunction(ai_provider=self.ai_provider),
             data_loader=ImageLoader(),
         )

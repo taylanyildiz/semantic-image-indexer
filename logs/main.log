@@ -1,0 +1,6 @@
+[34m2026-02-09 15:51:58 - INFO main -> ================================================================================[0m
+[34m2026-02-09 15:51:58 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 15:51:58 - INFO main -> ================================================================================[0m
+[34m2026-02-09 15:51:58 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 15:51:58 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 15:52:03 - INFO main -> Animal(species= African Elephant, primary_color=Grey, pattern=Tusks and Wrinkles, ear_tipped=False, collar=True, fur_length=Short, notable_features=Large Ears, Long Trunk, Tusks, health_urgency=Medium)[0m
