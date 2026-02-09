@@ -4,4 +4,10 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "chromadb>=1.4.1",
+    "open-clip-torch>=3.2.0",
+    "pillow>=12.1.0",
+    "python-dotenv>=1.2.1",
+    "torch>=2.10.0",
+]

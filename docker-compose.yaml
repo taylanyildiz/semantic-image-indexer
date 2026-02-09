@@ -1,0 +1,12 @@
+services:
+  chromadb:
+    image: chromadb/chroma:1.4.2.dev154
+    container_name: image-process-002
+    restart: unless-stopped
+    ports:
+      - 8000:8000
+    volumes:
+      - image-process-002:/data
+
+volumes:
+  image-process-002:
