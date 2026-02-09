@@ -13,11 +13,12 @@ class Logger:
         handler = logging.StreamHandler(sys.stdout)
         handler.setFormatter(self.format)
         self.logger.addHandler(handler)
+
         if file:
             file_handler = logging.FileHandler(
                 f"logs/{file}.log",
                 encoding="utf-8",
-                mode="w",
+                mode="a",
             )
             file_handler.setFormatter(self.format)
             self.logger.addHandler(file_handler)

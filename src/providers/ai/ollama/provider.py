@@ -9,10 +9,12 @@ from common.models import Animal
 from common.interfaces import AIProvider
 from pathlib import Path
 from typing import Union
+from common.logs.logger import Logger
 
 
 class OllamaProvider(AIProvider):
     def __init__(self):
+        self.logger = Logger(name="ollama-provider", file="ollama-provider")
         self.client = Client(
             host=OllamaConfig.host(),
             headers={
@@ -24,29 +26,58 @@ class OllamaProvider(AIProvider):
         self,
         image_data: Union[Path, str, np.ndarray, Image.Image],
     ) -> Animal:
-        processed_images = []
 
-        if isinstance(image_data, (np.ndarray, Image.Image)):
-            # Raw image datayı Base64'e çevir
-            if isinstance(image_data, np.ndarray):
-                pil_img = Image.fromarray(image_data.astype("uint8"), "RGB")
-            else:
-                pil_img = image_data
-
-            buffered = BytesIO()
-            pil_img.save(buffered, format="JPEG")
-            img_str = base64.b64encode(buffered.getvalue()).decode("utf-8")
-            processed_images.append(img_str)
+        if isinstance(image_data, (Path, str)):
+            pil_img = Image.open(image_data)
+        elif isinstance(image_data, np.ndarray):
+            pil_img = Image.fromarray(image_data[..., ::-1])  # BGR to RGB basit çevrim
         else:
-            # Path veya string ise doğrudan gönder
-            processed_images.append(str(image_data))
+            pil_img = image_data
+
+        buffered = BytesIO()
+        pil_img.save(buffered, format="JPEG")
+        img_bytes = buffered.getvalue()
+
         response = self.client.generate(
             model=OllamaConfig.model(),
-            prompt="Analyze this animal for metadata extraction. Return JSON only: species, primary_color, pattern, ear_tipped, collar, fur_length, notable_features, health_urgency.",
-            images=processed_images,
+            prompt=(
+                "You are an expert biological image analyst. Your task is to identify the main subject in the image strictly based on visual evidence. "
+                "STEP 1: IDENTIFY THE CATEGORY"
+                "- Is the subject a HUMAN? If yes, set species='Human', breed='N/A'."
+                "- Is the subject an ANIMAL? If yes, identify the species accurately (e.g., Felis catus, Canis lupus)."
+                "- Is the subject an OBJECT? If yes, describe it."
+                "STEP 2: DETAILED ANALYSIS (Only if Animal)"
+                "- If it is a CAT: Assume 'Domestic Shorthair' unless specific purebred traits are undeniable. "
+                "- Do NOT hallucinate animals if the image shows a person."
+                "Return a valid JSON object with the following keys:"
+                "- species: ('Human', 'Felis catus', 'American Wirehair', 'Canis lupus', etc.)"
+                "- breed: (If human: 'N/A'. If animal: 'Domestic Shorthair', 'Persian', etc.)"
+                "- primary_color: (Dominant color of fur/skin/clothing)"
+                "- pattern: (e.g., Tabby, Solid, Clothing pattern)"
+                "- ear_tipped: (boolean, usually False for humans/pets)"
+                "- collar: (boolean, or False if human)"
+                "- fur_length: (If human: 'N/A' or hair length. If animal: Short/Medium/Long)"
+                "- notable_features: (list of visible traits, e.g., 'Holding a cup', 'Wears a black jacket', 'Striped fur')"
+                "- health_urgency: (Low/Medium/High)"
+            ),
+            images=[img_bytes],
             format="json",
             stream=False,
-            think=False,
         )
-        metadata = json.loads(response["response"])
-        return Animal(**metadata)
+        raw_response = response.get("response", "")
+        self.logger.info(f"Ollama Raw Response -> {raw_response}")
+
+        try:
+            metadata = json.loads(raw_response)
+            if metadata.get("species") == "Human":
+                self.logger.warning(
+                    "Human detected in the image, Animal record will not be created."
+                )
+                return None
+            return Animal(**metadata)
+        except json.JSONDecodeError as e:
+            self.logger.error(f"Failed to parse JSON. Cleaned response: {raw_response}. Error: {e}")
+            return None
+        except Exception as e:
+            self.logger.error(f"Error processing metadata: {e}")
+            return None

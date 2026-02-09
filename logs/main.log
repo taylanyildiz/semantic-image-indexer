@@ -1,6 +1,239 @@
-[34m2026-02-09 15:51:58 - INFO main -> ================================================================================[0m
-[34m2026-02-09 15:51:58 - INFO main ->                            🚀 Application Starting...                            [0m
-[34m2026-02-09 15:51:58 - INFO main -> ================================================================================[0m
-[34m2026-02-09 15:51:58 - INFO main -> Application Name: image-process[0m
-[34m2026-02-09 15:51:58 - INFO main -> Application Version: 1.0[0m
-[34m2026-02-09 15:52:03 - INFO main -> Animal(species= African Elephant, primary_color=Grey, pattern=Tusks and Wrinkles, ear_tipped=False, collar=True, fur_length=Short, notable_features=Large Ears, Long Trunk, Tusks, health_urgency=Medium)[0m
+[34m2026-02-09 16:06:17 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:06:17 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:06:17 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:06:17 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:06:17 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:06:22 - INFO main -> Animal(species=Felis catus, breed=Persian, primary_color=#FFD7BE, pattern=Solid, ear_tipped=False, collar=False, fur_length=1.5, notable_features=Long, fluffy coat, Flat face, health_urgency=Low)[0m
+[34m2026-02-09 16:10:26 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:10:26 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:10:26 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:10:26 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:10:26 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:10:34 - INFO main -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Mackerel Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Stripes, Bright green eyes, health_urgency=Low)[0m
+[34m2026-02-09 16:11:25 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:11:25 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:11:25 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:11:25 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:11:25 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:11:37 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:11:37 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:11:37 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:11:37 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:11:37 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:12:46 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:12:46 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:12:46 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:12:46 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:12:46 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:13:02 - INFO main -> Animal - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby Brown and White, pattern=Mackerel Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Stripes, Bright Green eyes, health_urgency=Low)[0m
+[34m2026-02-09 16:13:02 - INFO main -> Animal - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Mackerel Tabby, ear_tipped=False, collar=True, fur_length=Medium, notable_features=Stripes, Green eyes, health_urgency=Low)[0m
+[34m2026-02-09 16:13:02 - INFO main -> Animal - 3 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Grey, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Stripes, White paws, health_urgency=Low)[0m
+[34m2026-02-09 16:16:09 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:16:09 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:16:09 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:16:09 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:16:09 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:16:40 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:16:40 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:16:40 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:16:40 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:16:40 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:21:17 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:21:17 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:21:17 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:21:17 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:21:17 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:22:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:22:20 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:22:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:22:20 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:22:20 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:22:45 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:22:45 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:22:45 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:22:45 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:22:45 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:23:05 - INFO main -> Animal - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Mackerel Tabby, ear_tipped=False, collar=True, fur_length=Medium, notable_features=Stripes, health_urgency=Low)[0m
+[34m2026-02-09 16:23:05 - INFO main -> Animal - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Mackerel Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Stripes, health_urgency=Low)[0m
+[34m2026-02-09 16:23:05 - INFO main -> Animal - 3 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Mackerel, ear_tipped=False, collar=True, fur_length=Short, notable_features=Stripes, Bright green eyes, health_urgency=Low)[0m
+[34m2026-02-09 16:23:05 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Stripes, White paws, health_urgency=Low)[0m
+[34m2026-02-09 16:23:05 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Medium, notable_features=Stripes, White paws, health_urgency=Low)[0m
+[34m2026-02-09 16:23:38 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:23:38 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:23:38 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:23:38 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:23:38 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:23:42 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Mackerel Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Stripes, health_urgency=Low)[0m
+[34m2026-02-09 16:26:21 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:26:21 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:26:21 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:26:21 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:26:21 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:26:28 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=, health_urgency=Low)[0m
+[34m2026-02-09 16:30:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:30:20 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:30:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:30:20 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:30:20 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:30:26 - INFO main -> People - 1 -> None[0m
+[34m2026-02-09 16:32:24 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:32:24 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:32:24 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:32:24 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:32:24 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:32:42 - INFO main -> Animal - 1 -> None[0m
+[34m2026-02-09 16:32:42 - INFO main -> Animal - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=False, fur_length=Short, notable_features=, health_urgency=Low)[0m
+[34m2026-02-09 16:32:42 - INFO main -> Animal - 3 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Golden, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a red collar, health_urgency=Low)[0m
+[34m2026-02-09 16:32:42 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wears a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:32:42 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:36:05 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:36:05 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:36:05 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:36:05 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:36:05 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:36:10 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wears a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:36:26 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:36:26 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:36:26 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:36:26 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:36:26 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:36:29 - INFO main -> People - 1 -> None[0m
+[34m2026-02-09 16:36:40 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:36:40 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:36:40 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:36:40 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:36:40 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:36:47 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=False, fur_length=Short, notable_features=, health_urgency=Low)[0m
+[34m2026-02-09 16:36:47 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Collared, health_urgency=Low)[0m
+[34m2026-02-09 16:37:00 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:37:00 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:37:00 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:37:00 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:37:00 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:37:07 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:37:07 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wears a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:39:17 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:39:17 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:39:17 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:39:17 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:39:17 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:39:25 - INFO main -> People - 1 -> Animal(species=, breed=None, primary_color=, pattern=None, ear_tipped=False, collar=False, fur_length=None, notable_features=, health_urgency=)[0m
+[34m2026-02-09 16:39:25 - INFO main -> People - 2 -> None[0m
+[34m2026-02-09 16:41:13 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:41:13 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:41:13 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:41:13 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:41:13 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:41:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:41:20 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:41:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:41:20 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:41:20 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:41:25 - INFO main -> People - 1 -> Animal(species=, breed=None, primary_color=, pattern=None, ear_tipped=False, collar=False, fur_length=None, notable_features=, health_urgency=)[0m
+[34m2026-02-09 16:41:25 - INFO main -> People - 2 -> Animal(species=, breed=None, primary_color=, pattern=None, ear_tipped=False, collar=False, fur_length=None, notable_features=, health_urgency=)[0m
+[34m2026-02-09 16:41:41 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:41:41 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:41:41 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:41:41 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:41:41 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:41:47 - INFO main -> People - 1 -> Animal(species=, breed=None, primary_color=, pattern=None, ear_tipped=False, collar=False, fur_length=None, notable_features=, health_urgency=)[0m
+[34m2026-02-09 16:41:47 - INFO main -> People - 2 -> Animal(species=[None], breed=[None], primary_color=[None], pattern=['solid'], ear_tipped=False, collar=False, fur_length=['short'], notable_features=brown eyes, black nose, health_urgency=['none'])[0m
+[34m2026-02-09 16:42:02 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:42:02 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:42:02 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:42:02 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:42:02 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:42:11 - INFO main -> Animal - 1 -> Animal(species=, breed=None, primary_color=None, pattern=None, ear_tipped=False, collar=False, fur_length=None, notable_features=, health_urgency=None)[0m
+[34m2026-02-09 16:42:11 - INFO main -> People - 1 -> None[0m
+[34m2026-02-09 16:42:11 - INFO main -> People - 2 -> Animal(species=, breed=None, primary_color=, pattern=None, ear_tipped=False, collar=False, fur_length=None, notable_features=, health_urgency=)[0m
+[34m2026-02-09 16:44:03 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:44:03 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:44:03 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:44:03 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:44:03 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:44:17 - INFO main -> Animal - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:44:17 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:44:17 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:45:12 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:45:12 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:45:12 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:45:12 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:45:12 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:45:28 - INFO main -> Animal - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:45:28 - INFO main -> Animal - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:45:28 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:45:28 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:46:37 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:46:37 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:46:37 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:46:37 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:46:37 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:46:54 - INFO main -> Animal - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=, health_urgency=Low)[0m
+[34m2026-02-09 16:46:54 - INFO main -> Animal - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a blue collar, health_urgency=Low)[0m
+[34m2026-02-09 16:46:54 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a collar, health_urgency=Low)[0m
+[34m2026-02-09 16:46:54 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Tabby, pattern=Mottled, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a blue collar, health_urgency=Low)[0m
+[34m2026-02-09 16:47:09 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:47:09 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:47:09 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:47:09 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:47:09 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:49:07 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:49:07 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:49:07 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:49:07 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:49:07 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:50:45 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:50:45 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:50:45 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:50:45 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:50:45 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:51:21 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:51:21 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:51:21 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:51:21 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:51:21 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:52:09 - INFO main -> Animal - 1 -> None[0m
+[34m2026-02-09 16:52:09 - INFO main -> Animal - 2 -> None[0m
+[34m2026-02-09 16:52:09 - INFO main -> People - 1 -> None[0m
+[34m2026-02-09 16:52:09 - INFO main -> People - 2 -> None[0m
+[34m2026-02-09 16:52:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:52:20 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:52:20 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:52:20 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:52:20 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:53:16 - INFO main -> Animal - 1 -> None[0m
+[34m2026-02-09 16:53:16 - INFO main -> Animal - 2 -> None[0m
+[34m2026-02-09 16:53:16 - INFO main -> People - 1 -> None[0m
+[34m2026-02-09 16:53:16 - INFO main -> People - 2 -> None[0m
+[34m2026-02-09 16:53:53 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:53:53 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 16:53:53 - INFO main -> ================================================================================[0m
+[34m2026-02-09 16:53:53 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 16:53:53 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 16:54:51 - INFO main -> Animal - 1 -> None[0m
+[34m2026-02-09 16:54:51 - INFO main -> Animal - 2 -> None[0m
+[34m2026-02-09 16:54:51 - INFO main -> People - 1 -> None[0m
+[34m2026-02-09 16:54:51 - INFO main -> People - 2 -> None[0m
+[34m2026-02-09 17:01:13 - INFO main -> ================================================================================[0m
+[34m2026-02-09 17:01:13 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 17:01:13 - INFO main -> ================================================================================[0m
+[34m2026-02-09 17:01:13 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 17:01:13 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 17:02:18 - INFO main -> Animal - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=orange, pattern=Solid with slight shading, ear_tipped=False, collar=False, fur_length=Short, notable_features=Relaxed posture with one paw extended, Clean and well-groomed fur, Visible whiskers, health_urgency=Low)[0m
+[34m2026-02-09 17:02:18 - INFO main -> Animal - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Gray, pattern=Tabby with white markings, ear_tipped=False, collar=False, fur_length=Medium, notable_features=Distinctive tabby stripes on the body, White patches on the chest and paws, Alert and attentive facial expression, Sitting on a patterned cushion, health_urgency=Low)[0m
+[34m2026-02-09 17:02:18 - INFO main -> People - 1 -> None[0m
+[34m2026-02-09 17:02:18 - INFO main -> People - 2 -> None[0m
+[34m2026-02-09 17:04:37 - INFO main -> ================================================================================[0m
+[34m2026-02-09 17:04:37 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 17:04:37 - INFO main -> ================================================================================[0m
+[34m2026-02-09 17:04:37 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 17:04:37 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 17:11:05 - INFO main -> ================================================================================[0m
+[34m2026-02-09 17:11:05 - INFO main ->                            🚀 Application Starting...                            [0m
+[34m2026-02-09 17:11:05 - INFO main -> ================================================================================[0m
+[34m2026-02-09 17:11:05 - INFO main -> Application Name: image-process[0m
+[34m2026-02-09 17:11:05 - INFO main -> Application Version: 1.0[0m
+[34m2026-02-09 17:11:28 - INFO main -> Animal - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a red collar, health_urgency=Low)[0m
+[34m2026-02-09 17:11:28 - INFO main -> Animal - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wears a collar, health_urgency=Low)[0m
+[34m2026-02-09 17:11:28 - INFO main -> People - 1 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Gray, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a red collar, health_urgency=Low)[0m
+[34m2026-02-09 17:11:28 - INFO main -> People - 2 -> Animal(species=Felis catus, breed=Domestic Shorthair, primary_color=Brown, pattern=Tabby, ear_tipped=False, collar=True, fur_length=Short, notable_features=Wearing a red collar, health_urgency=Low)[0m

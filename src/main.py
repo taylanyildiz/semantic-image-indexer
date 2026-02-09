@@ -17,40 +17,38 @@ def main():
 
     # Ollama provider
     ollama_provider: OllamaProvider = OllamaProvider()
-    animal = ollama_provider.generate_caption("assets/images/cat-4/IMG_0206.jpeg")
-    logger.info(animal)
 
-    # # Chromadb
-    # chromadb: ChromaDBProvider = ChromaDBProvider(ai_provider=ollama_provider)
-    # chromadb.connection()
+    # Chromadb
+    chromadb: ChromaDBProvider = ChromaDBProvider(ai_provider=ollama_provider)
+    chromadb.connection()
 
-    # # Collection
-    # collection: Collection = chromadb.collection(name="animal-001")
+    # Collection
+    collection: Collection = chromadb.collection(name="animal-001")
 
-    # # Indexing service
-    # indexing: IndexingService = IndexingService(collection)
+    # Indexing service
+    indexing: IndexingService = IndexingService(collection)
 
-    # # # Store images
-    # # indexing.process_and_store(
-    # #     "assets/images/cat-4",
-    # # )
+    # Store images
+    indexing.process_and_store(
+        "assets/images/cat-4",
+    )
 
-    # # Searching 1
-    # result1 = indexing.search(
-    #     "assets/images/cat-1/80FB62DA-C2F5-4946-AC65-C3081D484C53_4_5005_c.jpeg"
-    # )
+    # Searching 1
+    result1 = indexing.search(
+        "assets/images/cat-1/80FB62DA-C2F5-4946-AC65-C3081D484C53_4_5005_c.jpeg"
+    )
 
-    # # Searching 2
-    # result2 = indexing.search(
-    #     "assets/images/cat-1/778F1ABA-1E0B-4F2D-8D9D-F9AFEAE167D4_4_5005_c.jpeg"
-    # )
+    # Searching 2
+    result2 = indexing.search(
+        "assets/images/cat-1/778F1ABA-1E0B-4F2D-8D9D-F9AFEAE167D4_4_5005_c.jpeg"
+    )
 
-    # # Searching 3
-    # result3 = indexing.search("assets/images/cat-4/IMG_0208.jpeg")
+    # Searching 3
+    result3 = indexing.search("assets/images/cat-4/IMG_0208.jpeg")
 
-    # print(f"Result: 1 {result1}")
-    # print(f"Result: 2 {result2}")
-    # print(f"Result: 2 {result3}")
+    print(f"Result: 1 {result1}")
+    print(f"Result: 2 {result2}")
+    print(f"Result: 2 {result3}")
 
 
 if __name__ == "__main__":
